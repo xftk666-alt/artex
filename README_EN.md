@@ -698,18 +698,6 @@ This keeps multi-step attack chains **ordered, deduplicated, and resilient** des
 
 ---
 
-## Community
-
-Scan to follow the WeChat Official Account **SecSentry** and send a direct message to join the community group.
-
-<div align="center">
-
-<img src="screenshots/wx.png" alt="WeChat Official Account SecSentry" width="480" />
-
-</div>
-
----
-
 ## References
 
 https://github.com/oritera/Cairn
