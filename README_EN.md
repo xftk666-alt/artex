@@ -728,7 +728,7 @@ Anyone may freely use, modify, and distribute this project, provided that **deri
 
 **ARTEX (forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX)), maintained by [ChainReactors](https://www.chainreactors.ai)**
 
-> This repository is a personal fork of ARTEX for learning, research, and technical verification. Security testing should be performed only on targets or environments you are legally authorized to test.
+> This repository is a personal fork of ARTEX: an AI-assisted security testing system for explicitly authorized bug bounty and SRC engagements worldwide. Primary platforms: [HackerOne](https://www.hackerone.com/) · [Intigriti](https://www.intigriti.com/) · [Bugcrowd](https://www.bugcrowd.com/).
 
 ### Task Intelligence
 

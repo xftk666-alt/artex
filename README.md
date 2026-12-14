@@ -749,7 +749,7 @@ https://github.com/oritera/Cairn
 
 **ARTEX (forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX)), maintained by [ChainReactors](https://www.chainreactors.ai)**
 
-> 本仓库是基于 ARTEX 的个人 fork，用于学习、研究和技术验证。安全测试须在你拥有合法授权的目标或环境上进行。
+> 本仓库是基于 ARTEX 的个人 fork，是一个面向海内外明确授权的漏洞赏金（Bug Bounty）／SRC 场景的 AI 辅助安全测试系统。目前主要平台：[HackerOne](https://www.hackerone.com/) · [Intigriti](https://www.intigriti.com/) · [Bugcrowd](https://www.bugcrowd.com/)。
 
 ### 任务情报
 
