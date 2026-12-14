@@ -728,29 +728,7 @@ Anyone may freely use, modify, and distribute this project, provided that **deri
 
 **ARTEX (forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX)), maintained by [ChainReactors](https://www.chainreactors.ai)**
 
-> ⚠️ **Important Notice**: Open-source licenses themselves do not restrict field of use. The usage restrictions and disclaimer below represent additional terms and declarations from the authors—please abide by them strictly.
-
-**ARTEX is strictly for personal learning, code research, and local technical verification. It must not be used to test any live online system or website.**
-
-### Permitted Use
-
-- Reading, studying, and researching the source code, and verifying technical concepts in **isolated local environments**;
-- Non-offensive personal learning, academic research, and code review.
-
-### Prohibited Conduct
-
-- **Strictly prohibited from scanning, probing, exploiting, or attacking any website, live service, or networked system** (regardless of authorization or ownership);
-- Strictly prohibited for real-world penetration testing, red/blue team exercises, or production environments;
-- Strictly prohibited for unauthorized intrusion, data exfiltration, ransomware, denial of service, or any destructive/criminal activity;
-- Strictly prohibited from violating any applicable laws or regulations in your jurisdiction.
-
-### Legal Compliance
-
-Users are solely responsible for complying with all applicable cybersecurity, data protection, and computer crime laws in their jurisdiction (including, in Mainland China, the Cybersecurity Law, Data Security Law, Personal Information Protection Law, and related judicial interpretations). **All legal liabilities and consequences arising from using this tool rest solely with the user.**
-
-### Disclaimer
-
-This project is provided **"AS IS"** without warranty of any kind, express or implied. The authors and contributors bear no liability for any direct or indirect damages, data loss, system disruption, or legal disputes resulting from using this tool (properly or improperly). **By downloading, installing, or using this project, you acknowledge that you have read, understood, and agreed to all terms above.**
+> This repository is a personal fork of ARTEX for learning, research, and technical verification. Security testing should be performed only on targets or environments you are legally authorized to test.
 
 ### Task Intelligence
 
