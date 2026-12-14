@@ -714,19 +714,7 @@ Scan to follow the WeChat Official Account **SecSentry** and send a direct messa
 
 https://github.com/oritera/Cairn
 
-## License & Disclaimer
-
-### Open-Source License
-
-This project is forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) with original commit history and upstream attribution preserved, and is maintained by [ChainReactors](https://www.chainreactors.ai). For personal learning and academic research, it is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**—see [LICENSE](LICENSE) in the repository root for full terms.
-
-Anyone may freely use, modify, and distribute this project, provided that **derivative works are also open-sourced under AGPL-3.0**; in particular, **if you modify this project and make it available to users over a network (such as an online service), you must provide the complete corresponding source code to those users**.
-
-**Commercial Licensing & Partnerships**: To use this project in commercial or closed-source environments without AGPL-3.0 open-source obligations, contact [business@chainreactors.ai](mailto:business@chainreactors.ai).
-
-**Contribution Notice**: By submitting a Pull Request, you agree that your contributions may be used under both AGPL-3.0 and the project's commercial license.
-
-**ARTEX (forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX)), maintained by [ChainReactors](https://www.chainreactors.ai)**
+## About This Repository
 
 > This repository is a personal fork of ARTEX: an AI-assisted security testing system for explicitly authorized bug bounty and SRC engagements worldwide. Primary platforms: [HackerOne](https://www.hackerone.com/) · [Intigriti](https://www.intigriti.com/) · [Bugcrowd](https://www.bugcrowd.com/).
 
